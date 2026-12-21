@@ -22,7 +22,6 @@ A Python project that applies classical and deep-learning methods to brain MRI v
 │   └── Segment_Test.py      # segments TestSegment.nii
 ├── register/
 │   └── register.py          # Translation, Affine, B-spline (SimpleITK)
-├── results/                 # output images and metric files
 ├── requirements.txt
 └── README.md
 ```
